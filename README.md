@@ -1,10 +1,6 @@
 
 ### 项目列表
 
-[Unity技能编辑器](https://github.com/smartgrass/XCSkillEditor_Unity)
-
-[Pcr自动任务](https://github.com/smartgrass/AutoPcr)
-
 [桌面小工具](https://github.com/smartgrass/XCEasyTool)
 
 [XiaoCaoTools-Unity小工具](https://github.com/smartgrass/XiaoCaoTools)
