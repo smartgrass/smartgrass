@@ -5,7 +5,7 @@
 
 [Pcr自动任务](https://github.com/smartgrass/AutoPcr)
 
-[EasyCopy-Windows快捷粘贴板](https://github.com/smartgrass/EasyCopy-WinFrom)
+[桌面小工具](https://github.com/smartgrass/XCEasyTool)
 
 [XiaoCaoTools-Unity小工具](https://github.com/smartgrass/XiaoCaoTools)
 
